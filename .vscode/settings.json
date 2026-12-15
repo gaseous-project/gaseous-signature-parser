@@ -1,3 +1,7 @@
 {
-    "dotnet.defaultSolution": "gaseous-signature-parser.sln"
+    "dotnet.defaultSolution": "gaseous-signature-parser.sln",
+    "sonarlint.connectedMode.project": {
+        "connectionId": "gaseous-project",
+        "projectKey": "gaseous-project_gaseous-signature-parser"
+    }
 }
