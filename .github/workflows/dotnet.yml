@@ -1,0 +1,33 @@
+name: .NET
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  packages: read
+  contents: read
+
+jobs:
+  build:
+    name: Build Dotnet
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 11.0.x
+      - name: Sign in to Nuget
+        run: dotnet nuget add source --username "$GITHUB_ACTOR" --password "$GITHUB_TOKEN" --store-password-in-clear-text --name github "https://nuget.pkg.github.com/gaseous-project/index.json"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Restore dependencies
+        run: dotnet restore
+      - name: Build server
+        run: dotnet build ./gaseous-server/gaseous-server.csproj --no-restore -c Release
+      - name: Build CLI
+        run: dotnet build ./gaseous-cli/gaseous-cli.csproj --no-restore -c Release
