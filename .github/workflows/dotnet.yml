@@ -27,7 +27,5 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Restore dependencies
         run: dotnet restore
-      - name: Build server
-        run: dotnet build ./gaseous-server/gaseous-server.csproj --no-restore -c Release
-      - name: Build CLI
-        run: dotnet build ./gaseous-cli/gaseous-cli.csproj --no-restore -c Release
+      - name: Build
+        run: dotnet build --no-restore --configuration Release ./gaseous-signature-parser/gaseous-signature-parser.csproj
