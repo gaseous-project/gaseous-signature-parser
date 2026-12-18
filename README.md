@@ -13,6 +13,11 @@ This package provides parsing of TOSEC and other DAT files for the Gaseous Serve
 * N64 Hacks: https://github.com/darkblood159/Nintendo-64-RomHack-Dat
 * Pleasuredome: https://github.com/pleasuredome/pleasuredome/tree/gh-pages
 * MAME Redump: https://github.com/MetalSlug/MAMERedump
+* eXo: https://www.retro-exo.com/
+* PureDOSDAT: https://github.com/PureDOS/DAT
+* TotalDOSCollection: http://totaldoscollection.org
+* HackHash: https://hackhash.darkblood.uk
+* libretro: https://github.com/libretro/libretro-database
 
 ## How to use
 
