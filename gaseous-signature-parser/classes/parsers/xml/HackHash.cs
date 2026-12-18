@@ -29,7 +29,12 @@ namespace gaseous_signature_parser.classes.parsers
             ParseHeader(signatureObject, xmlHeader, "HackHash", md5Hash, sha1Hash);
 
             // parse platform
-            string platformName = signatureObject.Name.Split('(').Last().TrimEnd(')');
+            // Newer HackHash DATs give the platform code in <comment>; older ones only have it in <name>
+            string? platformCode = xmlHeader?.SelectSingleNode("comment")?.InnerText.Trim();
+            string[] headerNameParts = signatureObject.Name.Split('(');
+            string platformName = !string.IsNullOrEmpty(platformCode)
+                ? platformCode
+                : headerNameParts[headerNameParts.Length - 1].TrimEnd(')');
 
             // get machines
             signatureObject.Games = new List<RomSignatureObject.Game>();
