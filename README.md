@@ -9,12 +9,11 @@ This package provides parsing of TOSEC and other DAT files for the Gaseous Serve
 * Redump: http://redump.org/downloads/
 * Amiga `whdload_db.xml` (see notes): https://github.com/BlitterStudio/amiberry/blob/master/whdboot/game-data/whdload_db.xml
 * FBNeo: https://github.com/libretro/FBNeo/tree/master/dats
-* DOS DAT: https://github.com/PureDOS/DAT
+* PureDOS DAT: https://github.com/PureDOS/DAT
 * N64 Hacks: https://github.com/darkblood159/Nintendo-64-RomHack-Dat
 * Pleasuredome: https://github.com/pleasuredome/pleasuredome/tree/gh-pages
 * MAME Redump: https://github.com/MetalSlug/MAMERedump
 * eXo: https://www.retro-exo.com/
-* PureDOSDAT: https://github.com/PureDOS/DAT
 * TotalDOSCollection: http://totaldoscollection.org
 * HackHash: https://hackhash.darkblood.uk
 * libretro: https://github.com/libretro/libretro-database
